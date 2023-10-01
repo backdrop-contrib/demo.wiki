@@ -4,4 +4,4 @@ When a site is reset the existing database is replaced with the saved database a
 
 On reset the database is completely restored including the cache files at the time the snapshot was saved. The caches are not flushed.
 
-The demo module leaves the user added files and images untouched. It does not create a backup of these files. Thus files and images added or removed between snapshots will be the same when a previous snapshot is reset. If the files and images are to be preserved another application or technique will be required.
+The demo module leaves the user added files and images untouched. It does not create a backup of these files. Thus files and images added or removed between snapshots will be the same when a previous snapshot is reset. This may be an important consideration when creating a demonstration site ensuring that files and images cannot be uploaded, deleted or changed unless other measures are added to verify the files. If the files and images are to be preserved another application or technique will be required.
